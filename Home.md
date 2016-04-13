@@ -1,1 +1,8 @@
-Welcome to the mtec2250 wiki!
+## MTEC2250 
+## JOSUE ALBERTO
+
+
+![](https://github.com/albertojosue/mtec2250/blob/master/tech_image.jpg)
+
+
+
