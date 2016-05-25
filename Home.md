@@ -1,4 +1,4 @@
-## MTEC2250 
+## MTEC2250  Projects & Assignments 
 ## JOSUE ALBERTO
 
 
