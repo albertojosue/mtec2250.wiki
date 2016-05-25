@@ -8,7 +8,10 @@ Staying active in a big city means rubbing shoulders with cars, buses, trains an
 At the same time Flash is keeping you safe, it also engages those around you. Inspire others by letting them know you've reached your fitness goal, how many calories burned as you burn them and express reasons why you're running for.
 
 
-[Presentation](https://docs.google.com/presentation/d/1lBQzO9TeKgbA2WsVozXtW0-1dAU-_r-APuUfYL2apdU/pub?start=true&loop=false&delayms=5000)
+[PRESENTATION](https://docs.google.com/presentation/d/1lBQzO9TeKgbA2WsVozXtW0-1dAU-_r-APuUfYL2apdU/pub?start=true&loop=false&delayms=5000)
+
+[FLASH PROMO VIDEO](https://youtu.be/9U9AGiAPt4Q)
+
 
 ![](https://github.com/albertojosue/mtec2250/blob/master/Screen%20Shot%202016-05-25%20at%2012.12.28%20PM.png)
 
