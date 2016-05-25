@@ -10,3 +10,14 @@ At the same time Flash is keeping you safe, it also engages those around you. In
 
 [Presentation](https://docs.google.com/presentation/d/1lBQzO9TeKgbA2WsVozXtW0-1dAU-_r-APuUfYL2apdU/pub?start=true&loop=false&delayms=5000)
 
+![](https://github.com/albertojosue/mtec2250/blob/master/Screen%20Shot%202016-05-25%20at%2012.12.28%20PM.png)
+
+![](https://github.com/albertojosue/mtec2250/blob/master/IMG_0194-1024x768.jpg)
+
+![](https://github.com/albertojosue/mtec2250/blob/master/IMG_0195-1024x768.jpg)
+
+![](https://github.com/albertojosue/mtec2250/blob/master/IMG_0198-1024x768.jpg)
+
+![](https://github.com/albertojosue/mtec2250/blob/master/2829-07.jpg)
+
+
