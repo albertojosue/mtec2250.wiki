@@ -18,7 +18,7 @@ At the same time Flash is keeping you safe, it also engages those around you. In
 
 ![](https://github.com/albertojosue/mtec2250/blob/master/IMG_0198-1024x768.jpg)
 
-![](Nike-Elemt-Hoodie-Design-Prototype-1024x1024.jpg)
+![](https://github.com/albertojosue/mtec2250/blob/master/Nike-Elemt-Hoodie-Design-Prototype-1024x1024.jpg)
 
 ![](https://github.com/albertojosue/mtec2250/blob/master/2829-07.jpg)
 
