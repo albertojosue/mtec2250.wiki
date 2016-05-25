@@ -13,8 +13,6 @@ At the same time Flash is keeping you safe, it also engages those around you. In
 [FLASH PROMO VIDEO](https://youtu.be/9U9AGiAPt4Q)
 
 
-![](https://github.com/albertojosue/mtec2250/blob/master/Screen%20Shot%202016-05-25%20at%2012.12.28%20PM.png)
-
 ![](https://github.com/albertojosue/mtec2250/blob/master/1.png)
 ![](https://github.com/albertojosue/mtec2250/blob/master/2.png)
 ![](https://github.com/albertojosue/mtec2250/blob/master/3.png)
